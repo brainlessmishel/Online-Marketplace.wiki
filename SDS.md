@@ -1,0 +1,1 @@
+[Software Design Specification](https://github.com/brainlessmishel/Online-Marketplace/blob/master/SDS/SDS.pdf)
