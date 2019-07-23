@@ -7,4 +7,3 @@
 [Meeting Agenda-2](https://github.com/brainlessmishel/Online-Marketplace/blob/master/Meeting/Meeting%20Agenda-2.pdf)
 
 
-[Meeting Minutes-2](https://github.com/brainlessmishel/Online-Marketplace/blob/master/Meeting/Meeting%20Minutes%20-2.pdf)
